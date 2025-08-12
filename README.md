@@ -8,7 +8,7 @@ Manually identifying flower species based on measurements can be slow and prone 
 
 🎯 Objectives
 
-Train a Decision Tree Classifier to learn feature patterns.
+Train a Decision Tree Classifier to learn feature patterns
 
 Evaluate model accuracy and performance metrics.
 
